@@ -1,1 +1,1 @@
-[[Linkin Park|display text]]
+[[Linkin Park]]
